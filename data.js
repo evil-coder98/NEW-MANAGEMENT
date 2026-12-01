@@ -63,7 +63,33 @@ const CONFIG = {
     4:{energy:[200,500],hp:[220,340],damage:[10,18],speed:[1.2,2],sanityLoss:[10,10],breachable:true,idleDrain:.8,exerciseGain:1.5,exerciseLoss:2.2},
     5:{energy:[500,1500],hp:[350,600],damage:[18,35],speed:[1.8,3],sanityLoss:[15,25],breachable:true,idleDrain:2.1,exerciseGain:1.8,exerciseLoss:4.2}
   },
-  audio:{inactive:"",neutral:"",neutral2:"",neutral3:"",trumpet1:"",trumpet2:"",trumpet3:"",tooManyTrumpets:"",icbm:"",explosion:"",ordeal:"",click:"",breach:"",death:"",success:""}
+  audio:{inactive:"audio/inactive.mp3",
+
+  neutral:"audio/neutral-01.mp3",
+
+  neutral2:"audio/neutral-02.mp3",
+
+  neutral3:"audio/neutral-03.mp3",
+
+  trumpet1:"audio/trumpet-1.mp3",
+
+  trumpet2:"audio/trumpet-2.mp3",
+
+  trumpet3:"audio/trumpet-3.mp3",
+
+  tooManyTrumpets:"audio/too-many-trumpets.mp3",
+
+  icbm:"audio/icbm-countdown.mp3",
+
+  explosion:"audio/explosion.mp3",
+
+  breach:"audio/breach.mp3",
+
+  death:"audio/death.mp3",
+
+  click:"",
+
+  success:""}
 };
 const UTIL={
   rand(min,max){return Math.floor(Math.random()*(max-min+1))+min},
