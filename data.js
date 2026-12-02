@@ -75,7 +75,7 @@ const CONFIG = {
     4:{energy:[200,500],hp:[480,680],damage:[24,36],speed:[24,31],sanityLoss:[10,10],breachable:true,idleDrain:.8,exerciseGain:1.5,exerciseLoss:2.2},
     5:{energy:[500,1500],hp:[950,1350],damage:[42,65],speed:[34,44],sanityLoss:[15,25],breachable:true,idleDrain:2.1,exerciseGain:1.8,exerciseLoss:4.2}
   },
-  audio:{inactive:"",neutral:"",neutral2:"",neutral3:"",trumpet1:"",trumpet2:"",trumpet3:"",tooManyTrumpets:"",icbm:"",explosion:"",ordeal:"",click:"",breach:"",death:"",success:""}
+  audio:{}
 };
 const UTIL={
   rand(min,max){return Math.floor(Math.random()*(max-min+1))+min},
