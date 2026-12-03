@@ -76,8 +76,8 @@ const CONFIG = {
     5:{energy:[500,1500],hp:[950,1350],damage:[42,65],speed:[34,44],sanityLoss:[15,25],breachable:true,idleDrain:2.1,exerciseGain:1.8,exerciseLoss:4.2}
   },
   audio:{inactive:"audio/inactive.mp3",
-  neutral:"audio/neutral-1.mp3",
-  neutral2:"audio/neutral-1.mp3",
+  neutral:"audio/neutral-01.mp3",
+  neutral2:"audio/neutral-01.mp3",
   neutral3:"audio/neutral-1.mp3",
   trumpet1:"audio/trumpet-1.mp3",
   trumpet2:"audio/trumpet-2.mp3",
