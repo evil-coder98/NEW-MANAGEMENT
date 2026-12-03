@@ -78,7 +78,7 @@ const CONFIG = {
   audio:{inactive:"audio/inactive.mp3",
   neutral:"audio/neutral-01.mp3",
   neutral2:"audio/neutral-01.mp3",
-  neutral3:"audio/neutral-1.mp3",
+  neutral3:"audio/neutral-01.mp3",
   trumpet1:"audio/trumpet-1.mp3",
   trumpet2:"audio/trumpet-2.mp3",
   trumpet3:"audio/trumpet-3.mp3",
